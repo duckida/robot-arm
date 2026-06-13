@@ -1,0 +1,13 @@
+[project]
+name = "robot-arm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=2.8.0",
+    "gpiozero>=2.0.1",
+    "lgpio>=0.2.2.0",
+    "picamera2>=0.3.36",
+]
